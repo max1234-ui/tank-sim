@@ -4,6 +4,10 @@ Here i made a simulator setup  for tanks
 You heve two handles one to control each axis of the tank turret.
 You also have two pedals to control the tracks with one pedal = one track sadly no reverse gear.
 
+The encoders are screwed in with 6x m3 16mm screws to the platform and than follow the assembly in the CAD file.
+You can attach the platforms to your table with the four m27 printed screws.
+
+
 It utilises a custom PCB made in Kicad to connect the pedal buttons and encoders to the soldered on esp 32,
 to then be sent to your computer through USB C.
 
