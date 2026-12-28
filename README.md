@@ -18,6 +18,12 @@ here are the pcb editor pictures :
 <img width="945" height="704" alt="Screenshot 2026-12-28 154708" src="https://github.com/user-attachments/assets/8e6bf517-7fa5-4b46-8a04-4ace88b9d30e" />
 <img width="996" height="684" alt="Screenshot 2026-12-28 154730" src="https://github.com/user-attachments/assets/173c8f63-dea8-466f-9828-e0e893e2405a" />
 
+Printability:
+
+the whole sim set can be printed on just 6 256mmx 256mm 3d printer plates as shown below :
+
+<img width="1390" height="738" alt="image" src="https://github.com/user-attachments/assets/17b1c3f4-d249-4b9b-9fc2-e972cf13d041" />
+
 
 Here is the BOM 
 ## Bill of Materials (BOM)
@@ -32,3 +38,6 @@ Here is the BOM
 | **2** | **Return Springs** | Compression springs (`STANDERS Ø10 × 70 mm`, 4-pack) | €4.59 *(4-pack)* | **€4.59** | [Leroy Merlin FR](https://www.leroymerlin.fr/produits/quincaillerie/corniere-tube-tole-et-profile/accessoires-de-mecanique/ressort/ressorts-de-compression-p.html) |
 | **16** | **M3 × 16 mm Screws** | Socket head cap screws / BTR CHC DIN 912 A2 (2× 10-packs) | ~€3.50 *(10-pack)* | **~€7.00** | [Leroy Merlin FR](https://www.leroymerlin.fr/produits/vis-a-metaux-tete-cylindrique-six-pans-creux-m3-x-16mm-x-10pcs-vm-chc-btr-acier-inoxydable-a2-usage-exterieur-interieur-norme-din912-85563055.html) |
 | | | | **Estimated Total (5 PCBs):** | **~€163.99** | *(~€93.64 per single unit build; excl. shipping)* |[cite: 2, 4]
+
+
+Some ai was used for the decidal of parts and components for the pcb but none was used for the modelling .
