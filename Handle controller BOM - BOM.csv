@@ -1,0 +1,10 @@
+﻿Qty,Component,Part / spec,Unit price € (TTC),Subtotal € (TTC),Source
+1,3D printed housing,"PLA, 1,086.73 g total (1,055.49 g model + 31.24 g support; 6 plates, 1d 5h 8m) + ~30 cm (~0.9 g) filament for pedal hinge pins. ~€15.18/kg",15.18,16.50,[Bambu Lab EU Store](https://eu.store.bambulab.com/products/pla-basic-filament)
+5,Custom main hub PCB,"PCB fabrication (2-day build), $0.80 each",0.75,3.75,[JLCPCB](https://jlcpcb.com/)
+5,Main hub PCBA (assembled),"Standard PCBA: ESP32-S3-WROOM-1-N8, USBLC6-2SC6, AP2112K-3.3, USB-C, JST-XH, passives. $17.96 each",16.84,84.19,[JLCPCB](https://jlcpcb.com/)
+2,Optical encoders,"LPD3806-600BM (5 V, NPN open-collector, 600 PPR, 6 mm shaft)",22.39,44.78,[LaskaKit EU](https://www.laskakit.cz/en/la131174/) / [AliExpress FR](https://fr.aliexpress.com/item/1005003483893498.html)
+2,Pedal switches,KW11-3Z lever microswitches / momentary pushbuttons (price is for a 5-pack),3.18,3.18,[AliExpress FR](https://fr.aliexpress.com/item/1005004786446965.html)
+2,Return springs,STANDERS compression springs Ø10 × 70 mm (price is for a 4-pack),4.59,4.59,[Leroy Merlin FR](https://www.leroymerlin.fr/produits/quincaillerie/corniere-tube-tole-et-profile/accessoires-de-mecanique/ressort/ressorts-de-compression-p.html)
+16,M3 × 16 mm screws,"Socket head cap, DIN 912 A2 (2 × 10-packs, price is per pack)",3.50,7.00,[Leroy Merlin FR](https://www.leroymerlin.fr/produits/vis-a-metaux-tete-cylindrique-six-pans-creux-m3-x-16mm-x-10pcs-vm-chc-btr-acier-inoxydable-a2-usage-exterieur-interieur-norme-din912-85563055.html)
+,,,,,
+,Estimated total (5 PCBs),"About €93.64 for a single unit build; excl. shipping",,163.99,
